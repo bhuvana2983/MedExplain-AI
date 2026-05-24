@@ -1,0 +1,15 @@
+# Ignore backend dependencies and secrets
+medexplain-backend/node_modules/
+medexplain-backend/.env
+medexplain-backend/uploads/
+medexplain-backend/*.log
+
+# Ignore frontend dependencies and build outputs
+medexplain-frontend/node_modules/
+medexplain-frontend/dist/
+medexplain-frontend/build/
+medexplain-frontend/.env
+
+# System files
+.DS_Store
+Thumbs.db
