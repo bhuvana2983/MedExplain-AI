@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API = "http://localhost:5000/api";
+const API = "https://medexplain-ai.onrender.com/api";;
 
 export default function Login({ onLogin }) {
   const [mode, setMode] = useState("login");

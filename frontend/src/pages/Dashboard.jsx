@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API = "http://localhost:5000/api";
+const API = "https://medexplain-ai.onrender.com/api";;
 
 function getToken() {
   return localStorage.getItem("token");
