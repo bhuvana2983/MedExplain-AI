@@ -1,14 +1,14 @@
-# Ignore backend dependencies and secrets
-medexplain-backend/node_modules/
-medexplain-backend/.env
-medexplain-backend/uploads/
-medexplain-backend/*.log
+# Backend
+backend/node_modules
+backend/.env
+backend/uploads/
+backend/*.log
 
-# Ignore frontend dependencies and build outputs
-medexplain-frontend/node_modules/
-medexplain-frontend/dist/
-medexplain-frontend/build/
-medexplain-frontend/.env
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/build
+frontend/.env
 
 # System files
 .DS_Store
